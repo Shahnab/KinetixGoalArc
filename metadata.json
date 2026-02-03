@@ -1,0 +1,5 @@
+{
+  "name": "Tactical Pitch 3D",
+  "description": "Interactive 3D football data visualization displaying shot trajectories and pitch zones.",
+  "requestFramePermissions": []
+}
